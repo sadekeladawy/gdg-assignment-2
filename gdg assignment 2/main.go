@@ -1,7 +1,7 @@
 package main
 
 import (
-	"c++/mymath"
+	"gdg assignment 2/mymath"
 	"fmt"
 )
 
@@ -38,3 +38,4 @@ func main() {
 	fmt.Println("Result:", result)
 
 }
+
